@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "formation-spring",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
